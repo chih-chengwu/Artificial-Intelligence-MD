@@ -98,6 +98,9 @@ B. 瞭解 Tensor 張量是什麼? Why? https://reurl.cc/vKnKoj
 - 第 17~18 週可報告的論文如左側-期末可以報告的 paper, 同學不可選同一篇, 報告 50 分鐘, 提問/回答 10 分鐘
   登記 : https://reurl.cc/0avdNM
 - [跟資料正規化不同的懲罰項Regularization](請chatGPT協助說明的主題/跟資料正規化不同的懲罰項Regularization.pdf)
+- 註: 請自行尋找以下問題的答案
+1. 為何在在損失函數中加入懲罰項如 (L1、L2 正則化Regularization），可以限制模型複雜度並防止過擬合?
+2. 進一步說明 L1 與 L2 正則化Regularization 的差異
 
 ## 模組 3: 使用感知器實作及解說-手寫數字辨識 (第 9 章~第 12 章)
 
