@@ -108,13 +108,9 @@ B. 瞭解 Tensor 張量是什麼? Why? https://reurl.cc/vKnKoj
 - Perceptron: 是一種機器學習模型, 它可以被視為最簡單的人工神經網路。
 
 5. 第九章: tf.keras MNIST 手寫數字資料集介紹   [CH09-tf.kerasMNIST手寫數字資料集介紹.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH09-tf.kerasMNIST手寫數字資料集介紹.pdf)       [P9_188_TF_Keras_Mnist_Introduce.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P9_188_TF_Keras_Mnist_Introduce.ipynb)
-6. 第十章: 多層感知器模型 如何辨識手寫數字?  [CH10多層感知器模型如何辨識手寫數字.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH10多層感知器模型如何辨識手寫數字.pdf)
+6. 第十章: 多層感知器模型 如何辨識手寫數字?  [CH10多層感知器模型如何辨識手寫數字.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH10多層感知器模型如何辨識手寫數字.pdf)  	[P10_213_TF_Keras_Mnist_Preprocess.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P10_213_TF_Keras_Mnist_Preprocess.ipynb)
 
-		[P10_213_TF_Keras_Mnist_Preprocess.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P10_213_TF_Keras_Mnist_Preprocess.ipynb)
-
-8. 第十一章: tf.keras 多層感知器 (MLP) 辨識手寫數字  [CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf)
-
-                [P11_218_TF_Keras_Mnist_MLP_h256.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P11_218_TF_Keras_Mnist_MLP_h256.ipynb)  
+8. 第十一章: tf.keras 多層感知器 (MLP) 辨識手寫數字  [CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf)            [P11_218_TF_Keras_Mnist_MLP_h256.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P11_218_TF_Keras_Mnist_MLP_h256.ipynb)  
 
 10. 第十二章: 執行 Google Colab 筆記本程式碼 & VS-Code
 
