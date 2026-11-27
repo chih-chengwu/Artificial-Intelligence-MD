@@ -114,7 +114,7 @@ B. 瞭解 Tensor 張量是什麼? Why? https://reurl.cc/vKnKoj
 
 8. 第十一章: tf.keras 多層感知器 (MLP) 辨識手寫數字  [CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf)
 
-                [P11_218_TF_Keras_Mnist_MLP_h256.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P11_218_TF_Keras_Mnist_MLP_h256.ipynb)
+                [P11_218_TF_Keras_Mnist_MLP_h256.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P11_218_TF_Keras_Mnist_MLP_h256.ipynb)  
 
 10. 第十二章: 執行 Google Colab 筆記本程式碼 & VS-Code
 
