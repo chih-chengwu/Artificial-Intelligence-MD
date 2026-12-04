@@ -85,9 +85,9 @@
 - AI 訓練在反向傳播後有了梯度之後的優化器除了:梯度下降還有那些重要的⽅法? [優化器](反向傳播演算法與梯度下降法-關係/AI優化器方法比較1梯度下降2Adam.pdf)
 
 補充4: 激活函數
-- 第二章那6個激活函數公式那幾個是錯的呢_X又代表什麼意義呢.pdf [激活函數](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/第二章那6個激活函數公式那幾個是錯的呢_X又代表什麼意義呢.pdf)
 
-- Softmax激活函數,有表示的圖形嗎.pdf [激活函數](副本-資料夾\類神經網路\林大貴_大神回歸課本內容\Softmax激活函數,有表示的圖形嗎.pdf)
+-  [第二章那6個激活函數公式那幾個是錯的呢_X又代表什麼意義呢.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/第二章那6個激活函數公式那幾個是錯的呢_X又代表什麼意義呢.pdf)
+- [Softmax激活函數,有表示的圖形嗎.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/Softmax激活函數,有表示的圖形嗎.pdf)
 
 **思考:**
 
@@ -114,10 +114,8 @@ B. 瞭解 Tensor 張量是什麼? Why? https://reurl.cc/vKnKoj
 
 5. 第九章: tf.keras MNIST 手寫數字資料集介紹   [CH09-tf.kerasMNIST手寫數字資料集介紹.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH09-tf.kerasMNIST手寫數字資料集介紹.pdf)       [P9_188_TF_Keras_Mnist_Introduce.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P9_188_TF_Keras_Mnist_Introduce.ipynb)
 6. 第十章: 多層感知器模型 如何辨識手寫數字?  [CH10多層感知器模型如何辨識手寫數字.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH10多層感知器模型如何辨識手寫數字.pdf)  	[P10_213_TF_Keras_Mnist_Preprocess.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P10_213_TF_Keras_Mnist_Preprocess.ipynb)
-
-8. 第十一章: tf.keras 多層感知器 (MLP) 辨識手寫數字  [CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf)            [P11_218_TF_Keras_Mnist_MLP_h256.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P11_218_TF_Keras_Mnist_MLP_h256.ipynb)  
-
-10. 第十二章: 執行 Google Colab 筆記本程式碼 & VS-Code
+7. 第十一章: tf.keras 多層感知器 (MLP) 辨識手寫數字  [CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/CH11-tf.keras多層感知器(MLP)辨識手寫數字.pdf)            [P11_218_TF_Keras_Mnist_MLP_h256.ipynb](副本-資料夾/類神經網路/林大貴_大神回歸課本內容/P11_218_TF_Keras_Mnist_MLP_h256.ipynb)
+8. 第十二章: 執行 Google Colab 筆記本程式碼 & VS-Code
 
 ---
 
